@@ -29,7 +29,7 @@
         <div class="card-content">
           <div class="info-row">
             <span class="label">username:</span>
-            <span class="value">{{ userStore.username || '未登录' }}</span>
+            <span class="value">{{ username }}</span>
           </div>
           <div class="info-row">
             <span class="label">giteeId:</span>
@@ -78,6 +78,17 @@ const userStore = useUserStore();
 const logoutMessage = ref('');
 const router = useRouter();
 
+const username = computed(() => {
+  if(userStore.giteeId || userStore.token) {
+    if(userStore.username) {
+      return userStore.username;
+    } else {
+      return '已登录用户';
+    }
+  }else {
+    return '未登录用户';
+}
+});
 
  onMounted(() => {
   if(!userStore.token) {

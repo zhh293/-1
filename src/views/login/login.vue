@@ -4,12 +4,12 @@
       <div class="logo-badge">
         <img
           class="fas fa-shield-alt"
-          src="@/assets/ga.png"
+          src="@/assets/logo.png"
           alt="logo"
           style="display: flex; width: 100%; height: 100%"
         />
       </div>
-      <h1 class="system-title">公司管理系统</h1>
+      <h1 class="system-title">区块链管理系统</h1>
       <p class="system-subtitle">请使用您的账号登录系统</p>
     </div>
 

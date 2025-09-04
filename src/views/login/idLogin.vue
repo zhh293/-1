@@ -15,7 +15,7 @@
       
       <!-- 状态信息 -->
       <div class="status-info">
-        <h1 class="system-title">公司管理系统</h1>
+        <h1 class="system-title">公安局管理系统</h1>
         <p class="status-message">{{ message }}</p>
       </div>
       

@@ -1,13 +1,22 @@
-初始化项目：npm init vue@latest
+## 区块链身份验证系统
+### 功能介绍
+- 账密普通登录
+- 区块链身份认证：
+```    
+基于ZKP认证   
+如果用户已经在公安局存储身份信息，点击身份认证，
+本系统将会获得公安局系统返回的公钥，与本区块链公司系统对应的私钥进行校验，
+校验通过则直接登入系统，避免用户个人身份信息的泄露
+```
+- OAuth2授权gitee登录：  
+``` 
+通过OAuth2授权框架进行gitee账号的授权登录，
+当点击授权以后会保存giteeId并在下一次访问时自动登录，设置过期时限
+```
+```
+（上述两种登录方式经过token时限而实现自动登录）
+```
 
-下载element plus：npm install element-plus --save    
+### 技术栈
+vue3，typescript，pinia，springboot，spring security，redis，mysql     
 
-
-git操作：        
-git init         
-git add remote origin ...      
-git pull       
-
-axios: npm install axios         
-
-pinia持久化工具：npm i pinia-plugin-persistedstate    
